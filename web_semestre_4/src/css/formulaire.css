@@ -1,0 +1,9 @@
+.cadre {
+    background: #ffffff;
+    border-radius: var(--radius-card);
+    padding: 60px;
+    box-shadow: var(--couleur-primaire-transparente);
+    border: 1px solid rgba(0,0,0,0.02);
+    width: 100%;
+    max-width: 100%;
+}

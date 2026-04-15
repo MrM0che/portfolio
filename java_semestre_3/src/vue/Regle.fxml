@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controlleur.ControllerRegle">
+
+    <children>
+        <!-- Titre principal -->
+        <Label style="-fx-font-size: 24px; -fx-font-weight: bold;" text="Règle" AnchorPane.leftAnchor="370.0" AnchorPane.topAnchor="20.0" />
+
+        <!-- Bouton de retour -->
+        <Button minHeight="-Infinity" minWidth="-Infinity" onAction="#handleRegle" style="-fx-font-size: 18px;" text="Retour" AnchorPane.leftAnchor="15.0" AnchorPane.topAnchor="15.0">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+
+        <!-- Onglets -->
+        <TabPane fx:id="tabPane" style="-fx-background-radius: 8; -fx-font-size: 16px; -fx-background-color: white;" tabClosingPolicy="UNAVAILABLE" AnchorPane.bottomAnchor="15.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="75.0">
+            <tabs>
+
+                <!-- Onglet 1 : Règle du jeu -->
+                <Tab fx:id="regleTab" text="Règle du jeu">
+                    <content>
+                        <ScrollPane fitToHeight="true" fitToWidth="true" prefHeight="470.0" prefWidth="743.0">
+                            <content>
+                                <VBox fx:id="containerRegle" spacing="10.0" style="-fx-padding: 20;">
+                                    <Label fx:id="nomDuJeu" style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Jeu" />
+                                    <Label style="-fx-background-color: #555; -fx-min-height: 2px; -fx-max-height: 2px; -fx-pref-width: Infinity;" />
+
+                                    <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Description" />
+                                    <Label fx:id="descriptionDuJeu" style="-fx-font-size: 16px;" text="description" wrapText="true" />
+
+                                    <Label style="-fx-background-color: #555; -fx-min-height: 2px; -fx-max-height: 2px; -fx-pref-width: Infinity;" />
+                                    <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="But" />
+                                    <Label fx:id="butDuJeu" style="-fx-font-size: 16px;" text="Le but" wrapText="true" />
+                                </VBox>
+                            </content>
+                        </ScrollPane>
+                    </content>
+                </Tab>
+
+                <!-- Onglet 2 : Pictogrammes -->
+                <Tab fx:id="pictogrammeTab" text="Pictogrammes">
+                    <content>
+                        <ScrollPane fitToWidth="true">
+                            <content>
+                                <VBox fillWidth="true" spacing="10.0" style="-fx-padding: 20;">
+                                    <Label style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Pictogrammes" />
+                                    <Label style="-fx-background-color: #555; -fx-min-height: 2px; -fx-max-height: 2px; -fx-pref-width: Infinity;" />
+
+                                    <VBox fx:id="containerPictogrammes" fillWidth="true" spacing="15.0" />
+                                </VBox>
+                            </content>
+                        </ScrollPane>
+                    </content>
+                </Tab>
+            </tabs>
+            <cursor>
+                <Cursor fx:constant="DISAPPEAR" />
+            </cursor>
+        </TabPane>
+    </children>
+</AnchorPane>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FA">
+
+    <include layout="@layout/en_tete" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/bouton_retour"
+        android:textSize="16sp"
+        android:textColor="#212529"
+        android:backgroundTint="#FFC107"
+        android:layout_margin="16dp"
+        android:onClick="retour"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/listeDemande"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:padding="8dp"/>
+
+</LinearLayout>

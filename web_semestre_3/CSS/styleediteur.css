@@ -1,0 +1,45 @@
+/* Pour les champs normaux (texte, email...) */
+.champ-card {
+    /* Nécessaire pour que le bouton en absolute se repère par rapport à cette carte */
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.champ-card:hover {
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important; /* Petit effet au survol */
+}
+
+/* Positionnement du bouton supprimer pour les champs */
+.champ-btn-pos {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+}
+
+/* Pour le DÉBUT de groupe */
+/* On a besoin d'un conteneur relatif pour positionner le bouton du groupe */
+.groupe-overlay {
+    position: relative;
+    height: 0; /* Astuce : hauteur 0 pour ne pas décaler le design */
+    z-index: 20;
+}
+
+/* Le bouton du groupe doit être dans le Header Bleu */
+.groupe-btn-pos {
+    position: absolute;
+    top: 10px;   /* Ajuster selon la hauteur de ton header bleu */
+    right: 15px;
+}
+
+/* Le bouton croix rouge */
+.btn-link {
+    transition: transform 0.2s;
+}
+.btn-link:hover {
+    transform: scale(1.2);
+}
+
+#preview{
+    margin: 10px;
+}

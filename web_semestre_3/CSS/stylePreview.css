@@ -1,0 +1,155 @@
+/* --- RESET & BASE --- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 { text-align: center; margin-bottom: 20px; }
+h5 { margin: 0 0 5px 0; font-size: 1rem; }
+p { margin: 0; }
+
+/* --- SYSTÈME DE GRILLE (Grid System) --- */
+.grid-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -10px;
+    margin-left: -10px;
+    margin-bottom: 15px;
+}
+
+[class*="grid-col-"] {
+    position: relative;
+    width: 100%;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+/* Calcul des largeurs (12 colonnes) */
+.grid-col-1 { width: 8.3333%; }
+.grid-col-2 { width: 16.6666%; }
+.grid-col-3 { width: 25%; }
+.grid-col-4 { width: 33.3333%; }
+.grid-col-5 { width: 41.6666%; }
+.grid-col-6 { width: 50%; }
+.grid-col-7 { width: 58.3333%; }
+.grid-col-8 { width: 66.6666%; }
+.grid-col-9 { width: 75%; }
+.grid-col-10 { width: 83.3333%; }
+.grid-col-11 { width: 91.6666%; }
+.grid-col-12 { width: 100%; }
+
+/* Offsets (Décalages) */
+.grid-offset-1 { margin-left: 8.3333%; }
+.grid-offset-2 { margin-left: 16.6666%; }
+.grid-offset-3 { margin-left: 25%; }
+.grid-offset-4 { margin-left: 33.3333%; }
+/* Ajoutez d'autres offsets si nécessaire */
+
+/* --- ÉLÉMENTS DE FORMULAIRE --- */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.form-label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.text-danger { color: #dc3545; }
+.text-muted { color: #6c757d; font-size: 0.9em; }
+
+/* Inputs & Selects */
+.form-input, .form-select {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #495057;
+    background-color: #fff;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    transition: border-color .15s ease-in-out;
+}
+
+.form-input:focus, .form-select:focus {
+    border-color: #80bdff;
+    outline: 0;
+}
+
+.form-input:disabled, .form-select:disabled {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+}
+
+/* Checkbox & Radio */
+.form-check {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+.form-check-input { margin-right: 8px; }
+
+/* Boutons */
+.btn {
+    display: inline-block;
+    font-weight: 400;
+    text-align: center;
+    cursor: pointer;
+    border: 1px solid transparent;
+    padding: 8px 16px;
+    font-size: 1rem;
+    border-radius: 4px;
+    width: 100%;
+}
+.btn-primary {
+    color: #fff;
+    background-color: #007bff;
+    border-color: #007bff;
+}
+.btn-primary:hover { background-color: #0056b3; }
+.btn:disabled { background-color: #6c757d; cursor: not-allowed; }
+
+/* Groupes / Cards */
+.card {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.card-header {
+    padding: 10px 15px;
+    background-color: #f7f7f7;
+    border-bottom: 1px solid #ccc;
+    font-weight: bold;
+}
+.card-body {
+    padding: 15px;
+    flex: 1 1 auto;
+}
+
+/* Alignement utilitaire */
+.text-start { text-align: left; }
+.text-center { text-align: center; }
+.text-end { text-align: right; }

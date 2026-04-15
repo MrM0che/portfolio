@@ -1,0 +1,62 @@
+@media print {
+    /* Configuration de la page */
+    @page {
+        margin: 20mm;
+        size: auto;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: white;
+    }
+
+    /* Force tout le texte en noir */
+    body, p, h1, h2, h3, h4, h5, h6, span, div, label, input {
+        color: #000000 !important;
+        -webkit-text-fill-color: #000000 !important; /* Pour Chrome/Safari */
+    }
+
+    /* Cas spécifique pour astérisque rouge */
+    .rouge {
+        color: #000000 !important;
+    }
+
+    /* Bordures noir */
+    .shadow-sm, .shadow, .card, .champ-card {
+        box-shadow: none !important;
+    }
+
+    .card,
+    .card-header,
+    .form-control,
+    .champ-card,
+    .colorOutline {
+        border: 1px solid #000000 !important;
+        border-color: #000000 !important;
+    }
+
+
+    .card-header {
+        border-bottom: 1px solid #000000 !important;
+        background-color: transparent !important;
+    }
+
+
+    input.form-control {
+        background-color: #ffffff !important;
+        border: 1px solid #000000 !important;
+    }
+
+
+    input:focus {
+        box-shadow: none !important;
+        outline: none !important;
+    }
+
+
+    /* Agrandir pour prendre toute la largeur */
+    .card {
+        width: 100% !important;
+    }
+}

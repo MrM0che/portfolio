@@ -1,0 +1,38 @@
+/*Couleurs pouvant etres choisi par l'user*/
+:root{
+    /*Convention de nommage : type-theme-nomCouleur */
+
+    /*Couleurs princiaples*/
+    --main-light-green:      #206312;
+    --main-light-blue:       #19378A;
+    --main-light-red:        #991D14;
+    --main-light-magenta:    #9C1A8E;
+    --main-light-turquoise:  #015C57;
+    --main-light-black:      #000000;
+
+
+    --main-dark-gold:        #BF9A4E;
+    --main-dark-blue:        #3FB5D4;
+    --main-dark-lime:        #A0DE21;
+    --main-dark-orange:      #FF8800;
+    --main-dark-pink:        #FCA2B7;
+    --main-dark-yellow:      #DBC923;
+    --main-dark-white:       #ffffff;
+
+    /*Couleurs de base (fond)*/
+    --base-dark-black:       #000000;
+    --base-dark-grey:        #242424;
+    --base-dark-red:         #470A0A;
+    --base-dark-blue:        #0A0D47;
+    --base-dark-green: #1F350A;
+
+    --base-light-white:      #ffffff;
+    --base-light-grey:       #DEDEDE;
+    --base-light-red:        #ffe9e9;
+    --base-light-green:      #f6fde0;
+    --base-light-blue:       #ddf7ff;
+
+
+
+
+}

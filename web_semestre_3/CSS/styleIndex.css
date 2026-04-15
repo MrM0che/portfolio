@@ -1,0 +1,26 @@
+@import url("styles.css");
+
+/* --- HEADER --- */
+.box {
+    max-width: 1140px; /* Largeur max du conteneur centré */
+    width: 90%;
+    margin: 0 auto 20px auto; /* Centrage horizontal et marge du bas */
+    border: 2px solid var(--mainColor); /* Bordure générale */
+    border-radius: 15px;
+    background-color: var(--baseColor);
+}
+
+.iconEspace{
+    padding-top: 50px;
+    padding-bottom: 40px;
+}
+
+.btnValider{
+    padding-top: 20px;
+}
+
+.textEspacement{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+

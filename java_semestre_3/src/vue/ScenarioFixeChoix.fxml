@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400" prefWidth="600" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controlleur.ControllerScenarioFixeChoix">
+
+    <children>
+
+        <!-- BARRE HAUT -->
+        <HBox alignment="CENTER" layoutX="20.0" layoutY="14.0" spacing="20" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="14.0">
+            <Button onAction="#handleRetour" text="Retour">
+                <font><Font size="20" /></font>
+            </Button>
+
+            <Region HBox.hgrow="ALWAYS" />
+         <Button alignment="CENTER" mnemonicParsing="false" onAction="#handleOpenSettings" text="Paramètres" textAlignment="CENTER">
+            <padding>
+               <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+            </padding>
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+        </HBox>
+
+        <!-- MESSAGE D’INFORMATION -->
+        <Label alignment="CENTER" layoutX="20.0" layoutY="74.0" text="Sélectionnez un scénario parmi : ceux de base et ceux que vous avez importés/créés" textAlignment="CENTER" wrapText="true" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0">
+            <font><Font size="20" /></font>
+        </Label>
+
+              <!-- CHOICEBOX AU CENTRE -->
+        <VBox alignment="CENTER" layoutX="40.0" layoutY="150.0" prefHeight="26.0" prefWidth="520.0" spacing="10" styleClass="main-pane" AnchorPane.leftAnchor="40.0" AnchorPane.rightAnchor="40.0" AnchorPane.topAnchor="150.0">
+
+                     <ChoiceBox fx:id="listeScenario" maxWidth="Infinity">
+            </ChoiceBox>
+   
+                     <Button maxWidth="1.7976931348623157E308" onAction="#handleValider" prefHeight="43.0" prefWidth="134.0" text="Valider">
+                <font>
+               <Font size="20" />
+            </font>
+            </Button>
+
+              </VBox>
+
+               <Button layoutX="20.0" layoutY="340.0" maxWidth="Infinity" onAction="#suprimerScenario" text="Supprimer un scénario" AnchorPane.bottomAnchor="16.80000000000001" AnchorPane.leftAnchor="20.0">
+             <font>
+            <Font size="20" />
+         </font>
+         </Button>
+
+         <Button layoutX="398.0" layoutY="340.0" maxWidth="Infinity" onAction="#creeScenario" text="Créer un scénario" AnchorPane.bottomAnchor="16.80000000000001" AnchorPane.rightAnchor="20.399999999999977">
+             <font>
+            <Font size="20" />
+         </font>
+         </Button>
+
+    </children>
+
+</AnchorPane>

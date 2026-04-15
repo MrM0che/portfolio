@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="559.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controlleur.ControllerMenuScore">
+   <children>
+      <ScrollPane fitToHeight="true" fitToWidth="true" layoutX="16.8" layoutY="20.8" prefHeight="399.0" prefWidth="730.0" AnchorPane.bottomAnchor="139.0" AnchorPane.leftAnchor="17.0" AnchorPane.rightAnchor="13.0" AnchorPane.topAnchor="21.0">
+        <content>
+          <AnchorPane prefHeight="849.0" prefWidth="745.0">
+               <children>
+                  <GridPane fx:id="grilleDesScores" alignment="CENTER" gridLinesVisible="true" layoutY="64.8" prefHeight="570.0" prefWidth="745.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                    <columnConstraints>
+                      <ColumnConstraints hgrow="SOMETIMES" maxWidth="300.0" minWidth="140.0" prefWidth="140.0" />
+                      <ColumnConstraints hgrow="SOMETIMES" maxWidth="400.0" minWidth="250.0" prefWidth="258.0" />
+                        <ColumnConstraints hgrow="SOMETIMES" maxWidth="400.0" minWidth="250.0" prefWidth="258.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints maxHeight="247.79998626708985" minHeight="40.0" prefHeight="49.000000953674316" vgrow="SOMETIMES" />
+                      <RowConstraints maxHeight="113.0" minHeight="113.0" prefHeight="113.0" vgrow="SOMETIMES" />
+                      <RowConstraints maxHeight="113.0" minHeight="113.0" prefHeight="113.0" vgrow="SOMETIMES" />
+                        <RowConstraints maxHeight="113.0" minHeight="113.0" prefHeight="113.0" vgrow="SOMETIMES" />
+                        <RowConstraints maxHeight="168.79999389648435" minHeight="50.0" prefHeight="22.5999755859375" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="246.0" text="mode de jeu" textAlignment="CENTER">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="242.0" text="Meilleur Score" GridPane.columnIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="243.0" text="Meilleur Temps " GridPane.columnIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="246.0" text="QCM" GridPane.rowIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="nameUserQCMMS" alignment="CENTER" graphicTextGap="0.0" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="250.0" text="-" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="75.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="CENTER" ellipsisString="" prefHeight="30.0" prefWidth="180.0" text="nombre erreurs :" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                           <GridPane.margin>
+                              <Insets bottom="35.0" top="100.0" />
+                           </GridPane.margin>
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="TOP_RIGHT" prefHeight="30.0" prefWidth="81.0" text="temps :" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                           <GridPane.margin>
+                              <Insets bottom="50.0" top="50.0" />
+                           </GridPane.margin>
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="nameUserQCMMT" alignment="CENTER" graphicTextGap="0.0" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="250.0" text="-" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="75.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="CENTER" ellipsisString="" prefHeight="30.0" prefWidth="180.0" text="nombre erreurs :" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="TOP_RIGHT" prefHeight="30.0" prefWidth="81.0" text="temps :" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="50.0" top="50.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="246.0" text="Révision de la Grille" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="nameUserRevisionGrilleMS" alignment="CENTER" graphicTextGap="0.0" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="250.0" text="-" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="75.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="CENTER" ellipsisString="" prefHeight="30.0" prefWidth="180.0" text="nombre erreurs :" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="TOP_RIGHT" prefHeight="30.0" prefWidth="81.0" text="temps :" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="50.0" top="50.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="nameUserRevisionGrilleMT" alignment="CENTER" graphicTextGap="0.0" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="250.0" text="-" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="75.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="CENTER" ellipsisString="" prefHeight="37.0" prefWidth="180.0" text="nombre erreurs :" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="TOP_RIGHT" prefHeight="30.0" prefWidth="81.0" text="temps :" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="50.0" top="50.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="250.0" text="Scénario Aléatoire" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="nameUserScenarioAleatoireMS" alignment="CENTER" graphicTextGap="0.0" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="250.0" text="-" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="75.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="CENTER" ellipsisString="" prefHeight="30.0" prefWidth="180.0" text="nombre erreurs :" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="TOP_RIGHT" prefHeight="30.0" prefWidth="81.0" text="temps :" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="50.0" top="50.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="nameUserScenarioAleatoireMT" alignment="CENTER" graphicTextGap="0.0" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="250.0" text="-" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="75.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="CENTER" ellipsisString="" prefHeight="30.0" prefWidth="180.0" text="nombre erreurs :" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="TOP_RIGHT" prefHeight="30.0" prefWidth="81.0" text="temps :" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="50.0" top="50.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="scoreQCMMS" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" left="70.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="tempsQCMMS" alignment="CENTER_RIGHT" contentDisplay="RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets left="70.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="tempsQCMMT" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets left="70.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="scoreQCMMT" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" left="70.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="tempsRevisionGrilleMS" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets left="70.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="scoreRevisionGrilleMS" alignment="CENTER_RIGHT" ellipsisString="" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" left="70.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="tempsScenarioAleatoireMS" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets left="70.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="scoreScenarioAleatoireMS" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" left="70.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="tempsRevisionGrilleMT" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets left="70.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="scoreRevisionGrilleMT" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="2" GridPane.rowIndex="2">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" left="70.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="tempsScenarioAleatoireMT" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets left="70.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label fx:id="scoreScenarioAleatoireMT" alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="162.0" text="-" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                           <GridPane.margin>
+                              <Insets bottom="35.0" left="70.0" top="100.0" />
+                           </GridPane.margin>
+                        </Label>
+                        <Label alignment="CENTER" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="252.0" text="Scénarios Fixes" textAlignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" ellipsisString="" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="252.0" text="--------------------------------------------------------------------------------------------------------" textAlignment="CENTER" GridPane.rowIndex="4">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Label alignment="CENTER" ellipsisString="" maxWidth="1.7976931348623157E308" prefHeight="30.0" prefWidth="252.0" text="--------------------------------------------------------------------------------------------------------" textAlignment="CENTER" GridPane.columnIndex="2" GridPane.rowIndex="4">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </GridPane>
+               </children>
+            </AnchorPane>
+        </content>
+      </ScrollPane>
+      <Button layoutX="14.0" layoutY="452.0" mnemonicParsing="false" onAction="#handleRetour" prefHeight="50.0" prefWidth="730.0" text="Retour" AnchorPane.bottomAnchor="40.60000000000002" AnchorPane.leftAnchor="14.0" AnchorPane.rightAnchor="15.600000000000023">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controlleur.ControllerModeDeJeu">
+   <children>
+      <Label alignment="CENTER" layoutX="167.0" layoutY="31.0" text="Mode de jeu" AnchorPane.leftAnchor="167.0" AnchorPane.rightAnchor="166.0" AnchorPane.topAnchor="31.0">
+         <font>
+            <Font size="35.0" />
+         </font>
+      </Label>
+      <ScrollPane fitToHeight="true" fitToWidth="true" layoutX="42.0" layoutY="108.0" prefHeight="200.0" prefWidth="447.0" AnchorPane.bottomAnchor="86.0" AnchorPane.leftAnchor="42.0" AnchorPane.rightAnchor="40.0" AnchorPane.topAnchor="108.0">
+        <content>
+            <TilePane alignment="CENTER" hgap="50.0" prefColumns="2" prefHeight="0.0" prefRows="0" prefWidth="0.0" vgap="50.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#handleQCM" prefHeight="151.0" prefWidth="301.0" text="QCM">
+                     <font>
+                        <Font size="29.0" />
+                     </font>
+                  </Button>
+                  <Button mnemonicParsing="false" onAction="#handleRevisionGrille" prefHeight="151.0" prefWidth="301.0" text="Révision de la grille">
+                     <font>
+                        <Font size="29.0" />
+                     </font>
+                  </Button>
+                  <Button mnemonicParsing="false" onAction="#handleScenarioFixe" prefHeight="151.0" prefWidth="301.0" text="Scénario fixe">
+                     <font>
+                        <Font size="29.0" />
+                     </font>
+                  </Button>
+                  <Button mnemonicParsing="false" onAction="#handleScenarioAleatoire" prefHeight="151.0" prefWidth="301.0" text="Scénario aléatoire">
+                     <font>
+                        <Font size="29.0" />
+                     </font>
+                  </Button>
+               </children>
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+            </TilePane>
+        </content>
+      </ScrollPane>
+      <Button layoutX="80.0" layoutY="313.0" mnemonicParsing="false" onAction="#handleRetour" prefHeight="66.0" prefWidth="374.0" text="Retour" AnchorPane.bottomAnchor="15.0" AnchorPane.leftAnchor="80.0" AnchorPane.rightAnchor="78.39999999999998">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Button>
+      <Button alignment="CENTER" layoutX="389.0" layoutY="26.0" mnemonicParsing="false" onAction="#handleOpenSettings" text="Paramètres" AnchorPane.rightAnchor="14.199999999999932" AnchorPane.topAnchor="26.0">
+         <padding>
+            <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+         </padding>
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

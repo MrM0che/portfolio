@@ -1,0 +1,158 @@
+@import url("charteGraphique.css");
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--couleur-fond-page-erreur) !important;
+    background-image:
+            linear-gradient(rgba(255, 0, 0, 0.04) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255, 0, 0, 0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    font-family: 'Manrope', sans-serif;
+    color: var(--texte-corps);
+}
+
+.shape-circle {
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 2px solid var(--couleur-erreur);
+    top: -50px; left: -50px;
+    z-index: -1;
+    opacity: 0.5;
+    animation: float-circle 10s ease-in-out infinite;
+}
+
+.shape-square {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background-color: var(--couleur-erreur);
+    border-radius: 24px;
+    bottom: -30px;
+    right: -20px;
+    z-index: 10;
+    box-shadow: 0 15px 30px rgba(0, 85, 255, 0.25);
+    animation: float-square 7s ease-in-out infinite alternate;
+}
+
+/* Animations */
+@keyframes float-circle {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(20px, 20px) scale(1.1);
+    }
+}
+
+@keyframes float-square {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(-15px) rotate(15deg);
+    }
+}
+
+/* Carte pour afficher l'erreur */
+.clean-card {
+    position: relative;
+    background: #ffffff;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 24px 80px 24px 80px;
+    box-shadow: 0 30px 60px -10px rgba(0, 0, 0, 0.12);
+    padding: 4rem 3.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.watermark-icon {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    font-size: 10rem;
+    color: var(--couleur-erreur);
+    opacity: 0.8;
+    transform: rotate(15deg);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.card-content {
+    position: relative;
+    z-index: 1;
+    text-align: left;
+}
+
+.small-label {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: red;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--texte-titre);
+    margin: 0 0 1.5rem 0;
+    letter-spacing: -1px;
+}
+
+.error-text {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #475569;
+    font-weight: 500;
+    margin-bottom: 2.5rem;
+    padding-left: 20px;
+    border-left: 4px solid #cbd5e1;
+}
+
+/* Boutons */
+.actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn-main {
+    background-color: var(--texte-titre);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 4px 6px rgba(255, 0, 0, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-main:hover {
+    background-color: var(--couleur-erreur);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    color: white;
+}

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane minHeight="-Infinity" minWidth="-Infinity" prefHeight="460.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controlleur.ControllerScenarioAleatoire">
+    <children>
+        <Button alignment="CENTER" mnemonicParsing="false" onAction="#handleRetour" text="Retour" AnchorPane.leftAnchor="15.0" AnchorPane.topAnchor="15.0">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+        <Label fx:id="chronometre" alignment="CENTER" layoutX="274.0" layoutY="25.0" prefHeight="30.0" prefWidth="152.0" text="00:00:00:000" AnchorPane.leftAnchor="274.0" AnchorPane.rightAnchor="250.8" AnchorPane.topAnchor="25.0">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Label>
+        <Button alignment="CENTER" layoutX="440.0" layoutY="9.0" mnemonicParsing="false" onAction="#handleRegle" prefHeight="62.0" prefWidth="63.0" text="?" textAlignment="CENTER" AnchorPane.rightAnchor="172.8" AnchorPane.topAnchor="9.0">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+        <ScrollPane fitToWidth="true" prefHeight="125.0" prefWidth="459.0" vbarPolicy="NEVER" AnchorPane.bottomAnchor="12.400000000000006" AnchorPane.leftAnchor="34.0" AnchorPane.rightAnchor="182.40000000000003">
+            <content>
+                <TilePane fx:id="buttonPane" alignment="CENTER" hgap="25.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="126.0" prefWidth="850.0" vgap="25.0">
+                    <padding>
+                        <Insets bottom="25.0" left="25.0" right="25.0" top="25.0" />
+                    </padding>
+                </TilePane>
+            </content>
+        </ScrollPane>
+      <ScrollPane fitToWidth="true" layoutX="32.0" layoutY="107.19999694824219" AnchorPane.bottomAnchor="222.8" AnchorPane.leftAnchor="32.0" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="107.19999694824219">
+         <content>
+              <TextFlow fx:id="TextFlowHistory" maxHeight="1.7976931348623157E308" prefHeight="126.0" prefWidth="634.0" textAlignment="CENTER">
+                  <children>
+                      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="History" translateY="20.0" />
+                  </children>
+              </TextFlow>
+         </content>
+      </ScrollPane>
+      <Pane layoutX="32.0" layoutY="243.0" prefHeight="70.0" prefWidth="760.0" styleClass="main-pane" AnchorPane.bottomAnchor="146.6" AnchorPane.leftAnchor="32.0" AnchorPane.rightAnchor="8.0" />
+        <TextFlow fx:id="TextFlowCurrent" layoutX="28.0" layoutY="259.0" prefHeight="54.0" prefWidth="744.0" textAlignment="CENTER" AnchorPane.bottomAnchor="146.60000000000002" AnchorPane.leftAnchor="28.0" AnchorPane.rightAnchor="28.0">
+            <children>
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Current question" textAlignment="CENTER" wrappingWidth="89.00390625" />
+            </children>
+        </TextFlow>
+        <Button alignment="CENTER" layoutX="560.0" layoutY="10.0" mnemonicParsing="false" onAction="#handleOpenSettings" text="Paramètres" AnchorPane.rightAnchor="14.399999999999977" AnchorPane.topAnchor="10.0">
+            <padding>
+                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+            </padding>
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+        <Button layoutX="504.0" layoutY="382.0" mnemonicParsing="false" onAction="#validerChoix" prefHeight="62.0" prefWidth="146.0" text="Valider" AnchorPane.bottomAnchor="13.600000000000023" AnchorPane.rightAnchor="25.600000000000023">
+            <padding>
+                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+            </padding>
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+        <Text fx:id="secondChanceIndicator" disable="true" layoutX="504.0" layoutY="360.0" smooth="false" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="text-color" text="Text" textAlignment="CENTER" wrappingWidth="146.39999999999986" AnchorPane.bottomAnchor="93.0" AnchorPane.rightAnchor="26.0">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Text>
+        <Text fx:id="progressTracker" layoutX="146.0" layoutY="49.0" strokeType="OUTSIDE" strokeWidth="0.0" styleClass="text-color" text="Text" wrappingWidth="174.4000122070313" AnchorPane.leftAnchor="146.0" AnchorPane.topAnchor="27.0">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Text>
+    </children>
+</AnchorPane>

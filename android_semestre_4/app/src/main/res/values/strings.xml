@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">DemAndroid</string>
+
+
+    <string name="enTete_PlaceHolder">"Info utilisateur"</string>
+    <string name="enTete_Deconnexion">"Deconnexion"</string>
+
+    <string name="connexion_Identifiant">"Identifiant :"</string>
+    <string name="connexion_MDP">"Mot de passe :"</string>
+    <string name="connexion_PlaceHolder_Identifiant">"Tapez votre Identifiant"</string>
+    <string name="connexion_PlaceHolder_MDP">"Tapez votre mot de passe"</string>
+
+    <string name="consultation_Titre">"Information standard"</string>
+    <string name="consultation_PlaceHolderNom">"Nom : %s"</string>
+    <string name="consultation_PlaceHolderPrenom">"Prénom : %s"</string>
+    <string name="consultation_PlaceHolderTelephone">"Téléphone : %s"</string>
+    <string name="consultation_PlaceHolderEmail">"Email : %s"</string>
+    <string name="consultation_BoutonSignaler">"Signaler une erreur/demandes"</string>
+    <string name="consultation_BoutonConsulter">"Consulter demandes"</string>
+    <string name="consultation_BoutonAttestation">"Demande attestation"</string>
+
+    <string name="signalement_PlaceHolder_ChampTexte">Tapez votre message</string>
+
+    <string name="bouton_retour">"Retour"</string>
+    <string name="bouton_connexion">"Connexion"</string>
+    <string name="bouton_deconnexion">"Déconnexion"</string>
+    <string name="bouton_valider">Valider</string>
+    <string name="bouton_modifier">Modifier</string>
+
+    <string name="message_champ_vide">"Un champ n'a pas été remplie"</string>
+    <string name="probleme_base">"Un problème de connexion a eu lieu, veuillez réessayer plus tard."</string>
+    <string name="probleme_connexion">"Une connexion est nécessaire pour utiliser l'application"</string>
+    <string name="message_erreur_insertion">"Un problème a eu lieu durant l'insertion"</string>
+    <string name="message_erreur_modification">"Un problème a eu lieu durant la modification"</string>
+    <string name="message_erreur_connexion">"Votre identifiant ou votre mot de passe est invalide"</string>
+    <string name="message_erreur_url">"Un probleme est survenue lors de l'encodage en URL"</string>
+    <string name="message_non_trouve">"Erreur"</string>
+    <string name="attestation_texte">"Voulez vous recevoir une attestation à l'adresse email : %s"</string>
+
+    <string name="oui">OUI</string>
+    <string name="non">NON</string>
+    <string name="ok">OK</string>
+    <string name="titre_attestation">Attestation</string>
+    <string name="titre_erreur">Erreur</string>
+
+    <string name="titre_champ">Champ : </string>
+</resources>

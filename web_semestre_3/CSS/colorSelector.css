@@ -1,0 +1,111 @@
+@import "couleurs.css";
+/* Conteneur principal */
+.color-picker-container {
+    display: flex;
+    gap: 12px; /* Un peu plus d'espace pour les bordures */
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    padding: 10px;
+
+}
+
+/* On cache toujours l'input radio moche */
+.color-radio {
+    display: none; /* ou opacity: 0; position: absolute; pour l'accessibilité clavier */
+}
+
+/* --- ETAT SÉLECTIONNÉ (CHECKED) --- */
+
+.color-radio:checked + .color-swatch {
+    transform: scale(1.15);
+    /* On garde toujours la petite bordure interne blanche pour séparer la couleur */
+    border-color: #ffffff;
+}
+
+
+/* Thème CLAIR -> Anneau NOIR */
+.color-radio:checked + .color-swatch,
+html.clair .color-radio:checked + .color-swatch {
+    /* 0px offset, 0px blur, 2px spread, couleur Noire */
+    box-shadow: 0 0 0 2px #000000;
+}
+
+/* Thème SOMBRE -> Anneau BLANC */
+html.sombre .color-radio:checked + .color-swatch {
+    /* 0px offset, 0px blur, 2px spread, couleur Blanche */
+    box-shadow: 0 0 0 2px #ffffff;
+}
+
+/* Le style de la pastille */
+.color-swatch {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+
+    /* L'ASTUCE VISIBILITÉ TOUT TERRAIN : */
+
+    /* 1. Une bordure blanche solide de 2px à l'intérieur */
+    border: 2px solid #ffffff;
+
+    /* 2. Une fine ombre grise à l'extérieur (pour le contraste sur fond blanc) */
+    box-shadow: 0 0 0 1px #a0a0a0;
+}
+
+/* Effet au survol (Hover) */
+.color-swatch:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 0 1px #555; /* L'ombre devient plus sombre */
+}
+
+/* ETAT SÉLECTIONNÉ (CHECKED) */
+.color-radio:checked + .color-swatch {
+    transform: scale(1.15);
+
+    /* On garde la bordure blanche interne */
+    border-color: #ffffff;
+
+    /* On crée un effet "anneau de focus" très visible */
+    /* L'anneau externe devient no
+    background-color: var(--main-light-green);
+    color: var(--main-light-green);
+
+    background-color: var(--main-light-green);
+    color: var(--main-light-green);ir/foncé et un peu plus épais */
+    box-shadow: 0 0 0 2px #222222;
+}
+
+
+
+/* --- Classes de couleurs (Mapping des variables) --- */
+
+/* --- THÈME CLAIR : Principales --- */
+.color-m1 {
+    background-color: var(--mainColor1);
+    color: var(--mainColor1);
+}
+.color-m2 {
+    background-color: var(--mainColor2);
+    color: var(--mainColor2);
+}
+.color-m3 {
+    background-color: var(--mainColor3);
+    color: var(--mainColor3);
+}
+
+.color-b1 {
+    background-color: var(--baseColor1);
+    color: var(--baseColor1);
+}
+.color-b2 {
+    background-color: var(--baseColor2);
+    color: var(--baseColor2);
+}
+.color-b3 {
+    background-color: var(--baseColor3);
+    color: var(--baseColor3);
+}
+
+

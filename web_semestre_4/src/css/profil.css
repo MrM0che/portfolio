@@ -1,0 +1,200 @@
+@import url("charteGraphique.css");
+
+body {
+    background-color: var(--couleur-fond-page);
+    background-image:
+            linear-gradient(var(--couleur-primaire-fond-grille) 1px, transparent 1px),
+            linear-gradient(90deg, var(--couleur-primaire-fond-grille) 1px, transparent 1px);
+    background-size: 40px 40px;
+    min-height: 100vh;
+    position: relative;
+    padding-top: 80px;
+}
+
+.main-scroll-wrapper {
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+    position: relative;
+    z-index: 1;
+}
+
+.bg-decorations {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+    background-color: var(--couleur-fond-page);
+    background-image:
+            linear-gradient(rgba(0, 85, 255, 0.04) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(0, 85, 255, 0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+.blob-top {
+    position: absolute;
+    top: -10%;
+    right: -5%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0, 85, 255, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(60px);
+}
+
+.blob-bottom {
+    position: absolute;
+    bottom: 10%;
+    left: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.06) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(60px);
+}
+
+.full-screen-section {
+    min-height: 100vh;
+    width: 100%;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    padding-top: 80px;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+}
+
+.full-screen-section > .container {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.navigation-dots {
+    position: fixed;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    z-index: 1000;
+}
+
+.nav-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--couleur-primaire-transparente);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    display: block;
+}
+
+.nav-dot::before {
+    content: attr(data-label);
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%) translateX(10px);
+    background: var(--texte-titre);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.nav-dot:hover::before {
+    opacity: 1; transform: translateY(-50%) translateX(0);
+}
+
+.nav-dot:hover, .nav-dot.active {
+    background-color: var(--couleur-primaire); transform: scale(1.4);
+}
+
+.nav-dot.active {
+    box-shadow: 0 0 15px var(--couleur-primaire-transparente);
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--texte-titre);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.cadre {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: var(--radius-card);
+    box-shadow: var(--couleur-primaire-transparente);
+    padding: 3.5rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--texte-titre);
+}
+.form-control {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px;
+}
+.form-control:focus {
+    background-color: #fff;
+    border-color: var(--couleur-primaire);
+    box-shadow: 0 0 0 4px rgba(0, 85, 255, 0.1);
+}
+
+.alert {
+    max-width: 1200px;
+    margin: 0 auto 20px auto;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.cadre .row.border {
+    background-color: #fff;
+    border: 1px solid rgba(0,0,0,0.05);
+    border-radius: 16px;
+    box-shadow: var(--ombre-douce);
+    margin-bottom: 1rem;
+    padding: 1rem;
+    transition: border-color 0.2s;
+}
+.cadre .row.border:hover {
+    border-color: var(--couleur-primaire);
+}
+
+.footer-section {
+    scroll-snap-align: start;
+    position: relative;
+    z-index: 10;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .navigation-dots { display: none; }
+    .cadre { padding: 1.5rem !important; }
+}
+
+footer {
+    margin-top: 10px;
+}

@@ -1,0 +1,11 @@
+.button {
+    -fx-background-radius: 10;
+    -fx-padding: 12 18 12 18;
+    -fx-border-width: 0;
+    -fx-cursor: hand;
+}
+
+#GrilleDeRevision .button {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+}

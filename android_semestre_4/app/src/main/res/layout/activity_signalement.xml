@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FA">
+
+    <include layout="@layout/en_tete" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:elevation="2dp"
+                android:padding="20dp">
+
+                <Spinner
+                    android:id="@+id/spinSignalement"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/edittext_arrondi"
+                    android:layout_marginBottom="16dp"/>
+
+                <TextView
+                    android:id="@+id/texteChamp"
+                    android:layout_width="match_parent"
+                    android:layout_height="20dp"
+                    android:text="@string/titre_champ"/>
+
+                <Spinner
+                    android:id="@+id/spinChamp"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/edittext_arrondi"
+                    android:layout_marginBottom="16dp"/>
+
+                <EditText
+                    android:id="@+id/message"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="120dp"
+                    android:background="@drawable/edittext_arrondi"
+                    android:hint="@string/signalement_PlaceHolder_ChampTexte"
+                    android:gravity="top|start"
+                    android:padding="12dp"
+                    android:maxLength="200"
+                    android:inputType="textMultiLine"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:minHeight="40dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="@string/bouton_valider"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#212529"
+                    android:backgroundTint="#FFC107"
+                    android:layout_marginBottom="12dp"
+                    android:onClick="clicValidation"/>
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="@string/bouton_retour"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#495057"
+                    android:backgroundTint="#E9ECEF"
+                    android:onClick="retour"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

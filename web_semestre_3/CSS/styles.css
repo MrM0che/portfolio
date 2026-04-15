@@ -1,0 +1,426 @@
+@import "couleurs.css";
+:root{
+    --buttonRadius:7px; /*radius pour les arrondis de cadres et boutons*/
+}
+:root.clair{
+
+    --mainColor: var(--mainColor1) ;
+    --baseColor: var(--baseColor1) ;
+
+
+    /*Couleurs calculées pour un theme clair*/
+    --mainContrast: hsl(from var(--mainColor) h s calc(l - 20));    /* Contraste de la couleur principale (Texte, Contraste élevé) */
+    --background: hsl(from var(--baseColor) h s calc(l - 8)); /* Couleur de fond*/
+    --backgroundActive: hsl(from var(--background) h s calc(l + 8));        /* Version Pale de la couleur princiaple (Fonds actifs) */
+    --mainBorder: hsl(from var(--mainColor) h s calc(l - 2));       /* Bordures subtiles */
+}
+
+/*:root.sombre{ */
+
+/*    --mainColor: var(--mainColor2) ;*/
+/*    --baseColor: var(--baseColor2) ;*/
+
+/*    !*Couleurs calculées pour un theme sombre*!*/
+/*    --mainContrast:     hsl(from var(--mainColor) h s calc(l + 10));        !* Contraste de la couleur principale (Texte, Contraste élevé) *!*/
+/*    --background:       hsl(from var(--baseColor) h s calc(l + 12));        !* Couleur de fond*!*/
+/*    --backgroundActive: hsl(from var(--background) h s calc(l + 8));        !* Version Pale de la couleur princiaple (Fonds actifs) *!*/
+/*    --mainBorder:       hsl(from var(--mainColor) h s calc(l + 2));         !* Bordures subtiles *!*/
+/*}*/
+
+
+body {
+    background-color: var(--background);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--mainColor);
+}
+
+/* --- HEADER --- */
+header {
+    /* Z-INDEX TRÈS IMPORTANT : Doit être au-dessus du menu (1040) pour l'effet de glissement */
+    z-index: 1060;
+    top: 0;
+
+    background-color: var(--baseColor);
+    color: var(--mainColor);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Groupement visuel */
+    border-top: 5px solid var(--mainColor); /* Identité visuelle */
+}
+
+.logoContainer {
+    width: 80px;
+    height: 80px;
+
+    overflow: hidden;
+    display: flex;
+
+    background-color: var(--backgroundActive);
+    border: 2px solid var(--mainColor);
+    border-radius: 12px;
+    color: var(--mainContrast);
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+}
+
+.logoImg{
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: auto;
+}
+
+/*override de classes*/
+label{
+    margin-top: 6px;
+}
+
+/* Boutons d'action (Incitation à l'action) */
+.btn-custom-action {
+    background-color: var(--baseColor);
+    border: 1px solid var(--mainColor);
+    color: var(--mainColor);
+    border-radius: 50px;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.btn-custom-action:hover {
+    background-color: var(--mainColor);
+    color: var(--baseColor);
+    transform: translateY(-1px);
+}
+
+/* --- BOUTON BURGER --- */
+.burger-placement {
+    padding: 20px;
+}
+
+.burger-button {
+    top: 20px;
+    left: 20px;
+    z-index: 1070; /* Au-dessus de tout, même du header */
+    background-color: var(--mainColor);
+    color: var(--background);
+    width: 45px;
+    height: 45px;
+    border-radius: var(--buttonRadius);
+    border: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s;
+}
+
+.burger-button:hover {
+    background-color: var(--mainContrast);
+}
+
+/* --- MENU LATERAL (OFFCANVAS) --- */
+.custom-sidenav {
+    background-color: var(--baseColor);
+
+    /* VALEURS PAR DÉFAUT (seront écrasées par le JS) */
+    top: 114px;
+    height: calc(100vh - 114px);
+
+    border-right: 1px solid var(--mainBorder);
+    z-index: 1040; /* En dessous du header (1060) */
+    box-shadow: 4px 0 10px rgba(0,0,0,0.05);
+}
+
+#menuLateralLabel{
+    color: var(--mainColor);
+}
+
+/* Navigation (Guidage) */
+.custom-sidenav .nav-link {
+    color: var(--mainColor);
+    font-size: 1.1rem;
+    padding: 15px 20px;
+    margin: 5px 10px;
+    border-radius: var(--buttonRadius);
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.custom-sidenav .nav-link i {
+    width: 35px; /* Alignement propre des icônes */
+    text-align: center;
+    color: var(--mainColor);
+}
+
+
+
+/* État Actif et Survol (Feedback immédiat) */
+.custom-sidenav .nav-link:hover {
+    background-color: var(--background);
+    color: var(--mainColor);
+}
+
+.custom-sidenav .nav-link.active {
+    background-color: var(--backgroundActive);
+    color: var(--mainContrast);
+    font-weight: bold;
+    border-left: 4px solid var(--mainBorder);
+}
+
+/* Accordéon du menu */
+
+
+.custom-sidenav .accordion-button {
+    color: var(--mainColor);
+    font-size: 1.1rem;
+    padding: 15px 20px;
+    background-color: transparent;
+    box-shadow: none;
+
+}
+
+.custom-sidenav .accordion-button:not(.collapsed) {
+    color: var(--mainColor);
+    background-color: var(--backgroundActive);
+    font-weight: bold;
+
+}
+
+
+
+
+.accordion-item{
+    /*pas de fond sur tout l'acordéon si un des ces élement est actif*/
+    background: none;
+}
+
+
+
+/*.accordion-header .accordion-button.collapsed {*/
+/*    !* pas de background si aucun des élément est acif*!*/
+/*    background-color: transparent;*/
+/*    !* Optionnel : Ajuster la couleur du texte pour l'état replié *!*/
+/*    !* color: inherit; *!*/
+/*}*/
+
+.sideBar{
+    border-left-style: solid;
+    border-left-width: 3px;
+    border-left-color: var(--mainBorder);
+
+}
+
+/* --- PANNEAUX DE CONTENU (CARDS) --- */
+/* Organisation visuelle pour réduire la charge de travail */
+
+.card{
+    border: none;
+}
+.card-header{
+    border-bottom: 0px solid;
+}
+
+.dashboard-card {
+    background: var(--baseColor);
+    border: 1px solid var(--mainBorder);
+    border-radius: var(--buttonRadius);
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    margin-bottom: 20px;
+}
+
+.dashboard-card h1, .dashboard-card h2, .dashboard-card h3 {
+    color: var(--mainContrast);
+}
+
+/* --- Classes annexes (pour la présentation d'elements divers)*/
+/*Elements de texte*/
+.smallText{
+    font-size: 70%;
+    line-height:1;
+}
+.titre{
+    font-weight: bolder;
+    font-size: 200%;
+    color: var(--mainColor);
+}
+
+/*disposition des couleurs*/
+
+.colorReversed{
+    background-color: var(--mainColor);
+    color: var(--baseColor);
+}
+
+.colorReversedBackground{
+    background-color: var(--mainColor);
+    color: var(--background);
+}
+
+
+.colorOutline{
+    color: var(--mainColor);
+    background: none;
+    border-style: solid;
+    border-color: var(--mainBorder);
+    border-width: 2px;
+    border-radius: var(--buttonRadius);
+}
+
+.colorOutlineReversed{
+    color: var(--baseColor);
+    background: none;
+    border-style: solid;
+    border-color: var(--background);
+    border-width: 2px;
+    border-radius: var(--buttonRadius);
+}
+
+.colorStandard{
+    background-color: var(--baseColor);
+    color: var(--mainColor);
+}
+
+.colorStandard h1, .colorStandard h2, .colorStandard h3 {
+    color: var(--mainColor);
+}
+
+.colorStandard h1, .colorStandard h2, .colorStandard h3, .colorStandard h4, .colorStandard h5, .colorStandard h6{ /*surcharge des balises car la classe seul est ecrasé*/
+    color: var(--mainColor);
+    background-color: var(--baseColor);
+}
+
+.colorBackground{
+    background-color: var(--background);
+    color: var(--mainColor);
+}
+
+
+/*style d'icones*/
+.iconStyle{
+    color: var(--mainColor);
+}
+
+/*classes de style de block de contenu*/
+.blockHeader{
+    font-weight: bold;
+    padding-left: 5px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+
+.tabHeader{
+    font-weight: bold;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+
+
+.searchBar{
+    box-shadow: var(--background);
+    background-color: var(--baseColor);
+
+    border-style: solid;
+    border-width: 1px;
+    border-color: var(--mainBorder);
+    border-radius: 7px;
+}
+
+.connectionCard{
+    background-color: var(--baseColor);
+    border-style: solid;
+    border-width: 1px;
+}
+/*---OVERRIDE BOOTSTRAP---*/
+.btn-close {
+
+    --bs-btn-close-bg: none; /*supprime l'image SVG par défaut de Bootstrap */
+
+    /*prépare le bouton pour du texte */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+
+    --bs-btn-close-opacity: 1; /*opacite au max*/
+
+    /*definition de la couleur*/
+    color: var(--baseColor);
+}
+
+.btn-close::before {
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900; /* Obligatoire pour les icônes "Solid" */
+    content: "\f00d"; /*insere l'icone FontAwsome X en remplacement du X par defaut */
+    color: var(--baseColor);
+}
+
+
+
+/* override de la fleche (qui est un pseudo element) */
+.accordion-button::after {
+    /*supprime l'image SVG par défaut de Bootstrap */
+    --bs-accordion-btn-icon: none;
+    --bs-accordion-btn-active-icon: none;
+    background-image: none !important;
+
+    /*Font Awesome */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    content: "\f078"; /* Code pour 'chevron-down' */
+
+    /* prépare le bouton pour du texte */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem; /* Taille de l'icône */
+
+    /* Couleur de la flèche par défaut (fermée) */
+    color: var(--mainColor);
+}
+
+/* override de la fleche en ouvert (tout est fait sur la fleche fermée sauf la couleur)*/
+.accordion-button:not(.collapsed)::after {
+    color: var(--mainColor);
+}
+
+/*redefinition des couleurs des tables*/
+    /*  bootstrap utilise le child combinator ">" afin de cibler des elements
+     *  en fonction des element et/ou classes parents, il faut donc faire le meme chemin afin de surcharger le style
+     */
+.table-striped>thead>tr>th{
+    background-color: var(--mainColor);
+    color: var(--baseColor);
+    border: none;
+}
+
+.table-striped>tbody>tr:nth-child(odd)>td,
+.table-striped>tbody>tr:nth-child(odd)>th {
+    background-color: var(--baseColor);
+    color: var(--mainColor);
+    border: none;
+}
+
+.table-striped>tbody>tr:nth-child(even)>td,
+.table-striped>tbody>tr:nth-child(even)>th {
+    background-color: var(--background);
+    color: var(--mainColor);
+    border: none;
+}
+
+/*redefinition des composants des fenetres modales*/
+.modal-header{
+    background-color: var(--mainColor);
+    border-color: var(--baseColor);
+    color: var(--baseColor);
+}
+.modal-body{
+    background-color: var(--baseColor);
+    border-color: var(--mainColor);
+    color: var(--mainColor);
+
+}
+.modal-footer{
+    background-color: var(--mainColor);
+    border: none;
+}
+

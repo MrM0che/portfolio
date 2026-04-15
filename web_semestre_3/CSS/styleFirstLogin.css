@@ -1,0 +1,26 @@
+@import url("styles.css");
+
+:root{
+    --gradientLight : linear-gradient(var(--baseColor),var(--mainColor));
+    --gradientHeavy : linear-gradient(var(--baseColor),90%,var(--mainColor));
+}
+
+
+.formulaire{
+    background: var(--baseColor);
+    background-repeat: no-repeat;
+    border-color: var(--mainBorder);
+    border-style: solid;
+    border-radius: 10px;
+    padding: 25px;
+    color: var(--mainColor);
+
+
+    margin-top: 50px;
+}
+
+.btn-primary{
+    background-color: var(--mainColor);
+    border: var(--mainColor);
+}
+

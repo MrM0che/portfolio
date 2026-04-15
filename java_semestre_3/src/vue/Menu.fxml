@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<!-- Vue FXML améliorée et plus propre -->
+
+<AnchorPane prefHeight="550.0" prefWidth="575.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controlleur.ControllerMenu">
+
+    <children>
+
+        <!-- Titre principal -->
+        <Label fx:id="BIG" alignment="CENTER" text="SecuriTest" AnchorPane.leftAnchor="120.0" AnchorPane.rightAnchor="120.0" AnchorPane.topAnchor="40.0">
+            <font>
+                <Font size="38" />
+            </font>
+        </Label>
+
+        <!-- Bloc central stylé -->
+        <AnchorPane styleClass="main-pane" AnchorPane.bottomAnchor="80.0" AnchorPane.leftAnchor="120.0" AnchorPane.rightAnchor="120.0" AnchorPane.topAnchor="120.0">
+
+            <children>
+                <VBox alignment="CENTER" spacing="18" AnchorPane.bottomAnchor="15.0" AnchorPane.leftAnchor="15.0" AnchorPane.rightAnchor="15.0" AnchorPane.topAnchor="15.0">
+
+                    <!-- Bouton Jouer -->
+                    <Button maxWidth="1.7976931348623157E308" onAction="#handleJouer" prefHeight="60" prefWidth="250" text="Jouer" />
+
+                    <!-- Bouton Paramètre -->
+                    <Button maxWidth="1.7976931348623157E308" onAction="#handleParametre" prefHeight="60" prefWidth="250" text="Paramètres" />
+               <Button maxWidth="1.7976931348623157E308" onAction="#handleScores" prefHeight="60" prefWidth="250" text="Scores" />
+
+                    <!-- Bouton Quitter -->
+                    <Button maxWidth="1.7976931348623157E308" onAction="#handleQuitter" prefHeight="60" prefWidth="250" text="Quitter" />
+
+                </VBox>
+            </children>
+        </AnchorPane>
+
+        <!-- Logo en bas à gauche -->
+        <ImageView fitHeight="95" fitWidth="95" preserveRatio="true" AnchorPane.bottomAnchor="15" AnchorPane.leftAnchor="15">
+            <image>
+                <Image url="@../assets/logoSauveteur.png" />
+            </image>
+        </ImageView>
+
+        <!-- Label d'information -->
+        <Label styleClass="info-label" text="Sauveteur Secouriste du Travail" AnchorPane.bottomAnchor="15" AnchorPane.rightAnchor="15" />
+
+    </children>
+</AnchorPane>

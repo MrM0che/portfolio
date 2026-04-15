@@ -1,0 +1,40 @@
+/*override de classes existantes*/
+.row{
+    width: 100%;
+    margin: 0;
+}
+
+.btnCol{
+    width: 80%;
+    margin: auto;
+}
+
+.modal-body{
+    background-color: var(--background);
+}
+
+
+.card{
+    width: 100%;
+    margin: 0;
+    white-space: none;
+}
+
+
+/*classes de la page*/
+.btnBackground{
+    background-color: var(--baseColor);
+
+    height: 10vh;
+    margin: 1px;
+
+    border-width: 1px;
+    border-color: var(--mainColor);
+    border-radius: 7px;
+    border-style: solid;
+
+    align-content: center;
+    justify-content: center;
+}
+
+

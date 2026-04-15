@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}

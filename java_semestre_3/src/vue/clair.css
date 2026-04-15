@@ -1,0 +1,225 @@
+.root {
+    -fx-base: white;
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #f2f2f2);
+    -fx-text-fill: black;
+}
+/* Conteneur principal */
+.settings-root {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #f8f9fa);
+}
+
+/* En-tête */
+.settings-header {
+    -fx-padding: 0;
+}
+
+.page-title {
+    -fx-text-fill: #2E7D32;
+    -fx-font-weight: bold;
+}
+
+/* Zone de contenu blanche */
+.content-box {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 10, 0, 0, 2);
+    -fx-padding: 20;
+}
+
+/* TabPane */
+.settings-tabpane {
+    -fx-border-color: transparent;
+}
+
+.settings-tabpane .tab {
+    -fx-background-color: #f5f5f5;
+}
+
+.settings-tabpane .tab:selected {
+    -fx-background-color: white;
+}
+
+.settings-tabpane .tab-label {
+    -fx-text-fill: #616161;
+}
+
+.settings-tabpane .tab:selected .tab-label {
+    -fx-text-fill: #2E7D32;
+    -fx-font-weight: bold;
+}
+
+/* Contenu des onglets */
+.tab-content {
+    -fx-background-color: #fafafa;
+}
+
+/* Bouton principal (hérité de base) */
+.button {
+    -fx-text-fill: #1B5E20;
+    -fx-padding: 12 26;
+    -fx-background-color: linear-gradient(to bottom right, #E8F5E9, #C8E6C9);
+    -fx-background-radius: 14;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.20), 8, 0, 0, 3);
+    -fx-alignment: center;
+    -fx-border-color: #A5D6A7;
+    -fx-border-radius: 14;
+    -fx-border-width: 2;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #D0E8D0, #B2DDB3);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0, 0, 4);
+}
+
+.button:pressed {
+    -fx-background-color: linear-gradient(to bottom right, #A5D6A7, #81C784);
+}
+
+/* Bouton fermer */
+.btn-close {
+    -fx-background-color: #f5f5f5;
+    -fx-text-fill: #616161;
+    -fx-background-radius: 10;
+    -fx-padding: 8 18;
+    -fx-font-size: 14px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 10;
+    -fx-border-width: 1.5;
+    -fx-effect: none;
+}
+
+.btn-close:hover {
+    -fx-background-color: #eeeeee;
+}
+
+/* Bouton primaire (Connexion, Connexion serveur) */
+.btn-primary {
+    -fx-font-size: 16px;
+    -fx-padding: 14 0;
+}
+
+/* Bouton secondaire (Trouver IPs, Vérifier IP) */
+.btn-secondary {
+    -fx-font-size: 14px;
+    -fx-padding: 12 20;
+}
+
+/* Bouton neutre (Par défaut, Annuler) */
+.btn-neutral {
+    -fx-background-color: #f5f5f5;
+    -fx-text-fill: #616161;
+    -fx-padding: 12 28;
+    -fx-font-size: 15px;
+    -fx-effect: none;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 14;
+    -fx-border-width: 1.5;
+}
+
+.btn-neutral:hover {
+    -fx-background-color: #eeeeee;
+}
+
+/* Bouton validation */
+.btn-validate {
+    -fx-padding: 12 32;
+    -fx-font-size: 15px;
+}
+
+.label {
+    -fx-text-fill: #1B5E20;
+}
+
+/* Label de section (titres) */
+.section-label {
+    -fx-text-fill: #2E7D32;
+    -fx-font-weight: bold;
+}
+
+/* Label de champ */
+.field-label {
+    -fx-text-fill: #616161;
+}
+
+/* Label séparateur "ou" */
+.separator-label {
+    -fx-text-fill: #9E9E9E;
+    -fx-font-size: 14px;
+}
+
+/* Titre principal */
+#BIG {
+    -fx-text-fill: #2E7D32;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 4, 0, 0, 1);
+}
+
+/* Label du bas */
+.info-label {
+    -fx-text-fill: #4CAF50;
+    -fx-font-size: 14px;
+}
+
+/* TextField et MenuButton standards */
+.input-field {
+    -fx-background-color: white;
+    -fx-border-color: #C8E6C9;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 12 20;
+    -fx-font-size: 16px;
+    -fx-text-fill: #212121;
+}
+
+.input-field:focused {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 2;
+}
+
+/* ComboBox et TextField plus petits */
+.input-field-small {
+    -fx-background-color: white;
+    -fx-border-color: #C8E6C9;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 10 15;
+    -fx-text-fill: #212121;
+}
+
+.input-field-small:focused {
+    -fx-border-color: #4CAF50;
+    -fx-border-width: 2;
+}
+
+/* État prêt (vert) */
+.status-ready {
+    -fx-background-color: #E8F5E9;
+    -fx-border-color: #81C784;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 15;
+    -fx-text-fill: #2E7D32;
+    -fx-font-size: 14px;
+}
+
+/* État éteint/erreur (rouge) */
+.status-off {
+    -fx-background-color: #FFEBEE;
+    -fx-border-color: #EF5350;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 15;
+    -fx-text-fill: #C62828;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.main-pane {
+    -fx-background-color: linear-gradient(to bottom right, #43A047, #2E7D32);
+    -fx-background-radius: 18;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.30), 12, 0, 0, 4);
+}
